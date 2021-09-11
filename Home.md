@@ -6,8 +6,11 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
 <details open="open">
   <summary>Table of Contents</summary>
   <ol>
-    <li>
-      <a href="#Setup-for-VM">Setup for VM</a>
+      <a href="#getting-started">Getting Started</a>
+      <ul>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation">Installation</a></li>
+      </ul>
     </li>
     <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">File or Directory Not Found</a></li>
     <li><a href="">Error2</a></li>
