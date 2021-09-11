@@ -18,12 +18,29 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
       <a>Ubuntu Terminal Errors</a>
       <ul>
          <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
-File or Directory Not Found</a></li>
+               File or Directory Not Found</a></li>
          <li><a href="">
-Insufficent Permissions</a></li>
+               Insufficent Permissions</a></li>
       </ul>
     </li>
-    <li><a href="#usage">Guest-Additions issues</a></li>
-    <li><a href="#roadmap">Syscall Errors/Issues</a></li>
+    <li>
+      <a>Guest Additions Issues</a>
+      <ul>
+         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
+               Coming Soon</a></li>
+         <li><a href="">
+               Coming Soon</a></li>
+      </ul>
+    </li>
+    <li>
+      <a>Syscall Issues</a>
+      <ul>
+         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
+               Coming Soon</a></li>
+         <li><a href="">
+               Coming Soon</a></li>
+      </ul>
+    </li>
+
   </ol>
 </details>
