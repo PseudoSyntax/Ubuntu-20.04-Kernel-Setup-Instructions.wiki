@@ -9,7 +9,7 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#VM-Setup-Errors">VM/Installation Errors</a>
+      <a>VM/Installation Errors</a>
       <ul>
         <li><a href="">System Disk Won't Show up</a></li>
       </ul>
@@ -19,8 +19,8 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
       <ul>
          <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
 File or Directory Not Found</a></li>
-         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
-File or Directory Not Found</a></li>
+         <li><a href="">
+Insufficent Permissions</a></li>
       </ul>
     </li>
     <li><a href="#usage">Guest-Additions issues</a></li>
