@@ -12,7 +12,7 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
     <li>
       <a href="#VM-Setup-Errors">VM Setup Errors</a>
       <ul>
-        <li><a href="#built-with">Built With</a></li>
+        <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">File or Directory Not Found</a></li>
       </ul>
     </li>
     <li>
