@@ -2,7 +2,6 @@
 
 Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
 
-<li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">File or Directory Not Found</a></li>
 
 
 <!-- TABLE OF CONTENTS -->
