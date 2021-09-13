@@ -1,1 +1,1 @@
-I haven't filled documentations for some errors yet so feel free to message me if your stuck on one
+I haven't filled documentations for some errors yet so feel free to message me if your stuck on one -Chicken
