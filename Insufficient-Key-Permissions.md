@@ -1,8 +1,7 @@
 ## Fix Level: Medium
 
-**==================================** 
 
-go into the .config file using, 
+Navigate into the .config file using, 
 
 >sudo nano .config 
 
