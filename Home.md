@@ -28,8 +28,8 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
     <li>
       <a>Guest Additions Issues</a>
       <ul>
-         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/File-or-Directory-Not-Found">
-               Coming Soon</a></li>
+         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/After-Syscall-my-GA-no-longer-works">
+               GA No Longer Works After Syscall</a></li>
          <li><a href="">
                Coming Soon</a></li>
       </ul>
