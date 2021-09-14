@@ -21,7 +21,7 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
                File or Directory Not Found</a></li>
          <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/Configuration-File-Not-Found">
                Configuration File Not Found</a></li>
-         <li><a href="">
+         <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/Insufficient-Key-Permissions">
                Insufficent Permissions</a></li>
       </ul>
     </li>
