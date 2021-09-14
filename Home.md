@@ -11,7 +11,7 @@ Welcome to the Ubuntu-20.04-Kernel-Setup-Instructions wiki!
     <li>
       <a>VM/Installation Errors</a>
       <ul>
-        <li><a href="">System Disk Won't Show up</a></li>
+        <li><a href="https://github.com/PseudoSyntax/Ubuntu-20.04-Kernel-Setup-Instructions/wiki/Disk-Image-not-found">System Disk Won't Show up</a></li>
       </ul>
     </li>
     <li>
